@@ -1,3 +1,14 @@
+- repo: nix_unstable
+  srcname: gatekeeper
+  visiblename: gatekeeper
+  version: 3.23.1
+  origversion: null
+  status: newest
+  summary: Policy Controller for Kubernetes
+  maintainers:
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: alt_p11
   srcname: gatekeeper
   binnames:
@@ -85,7 +96,7 @@
     - sandro.jaeckel@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: gatekeeper
   visiblename: gatekeeper
   version: 3.23.1
