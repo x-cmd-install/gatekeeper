@@ -48,22 +48,22 @@ x install gatekeeper
 
 ## 流行度
 
-- **Star**: 4,306 · **Fork**: 903 · **开放 issue**: 1,595 · **贡献者**: 276
+- **Star**: 4,306 · **Fork**: 904 · **开放 issue**: 1,595 · **贡献者**: 276
 
 ## 累计统计
 
-- **发布数**: 143 · **已合并 PR**: 2627 · **开放 PR**: 40 · **已关闭 issue**: 1440 · **开放 issue**: 155 · **提交数**: 2436
+- **发布数**: 143 · **已合并 PR**: 2627 · **开放 PR**: 41 · **已关闭 issue**: 1440 · **开放 issue**: 155 · **提交数**: 2436
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 27 | 12 | 0 | 4 | 27 |
-| last60d | 2026-10-06 | 1 | 54 | 15 | 5 | 10 | 60 |
-| 90d | 2026-09-06 | 1 | 79 | 21 | 6 | 15 | 89 |
-| last180d | 2026-06-08 | 5 | 241 | 33 | 15 | 23 | 247 |
-| 360d | 2025-12-10 | 12 | 465 | 38 | 39 | 34 | 440 |
-| last720d | 2024-12-15 | 33 | 809 | 40 | 153 | 59 | 750 |
+| 30d | 2026-11-06 | 1 | 27 | 13 | 0 | 4 | 0 |
+| last60d | 2026-10-07 | 1 | 54 | 16 | 5 | 10 | 0 |
+| 90d | 2026-09-07 | 1 | 73 | 22 | 6 | 15 | 0 |
+| last180d | 2026-06-09 | 5 | 240 | 34 | 15 | 23 | 0 |
+| 360d | 2025-12-11 | 12 | 464 | 39 | 38 | 33 | 0 |
+| last720d | 2024-12-16 | 33 | 804 | 41 | 151 | 59 | 750 |
 
 ## Release 资产
 
@@ -75,6 +75,14 @@ x install gatekeeper
 | [gator-v3.23.1-linux-arm64.tar.gz](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.1/gator-v3.23.1-linux-arm64.tar.gz) | 34.0 MiB | `native/linux/arm64` |
 | [sha256sums.txt](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.1/sha256sums.txt) | 406 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/gatekeeper) 上共有 **9** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `3.23.1` | ✅ latest |
+
 ## 改进这些数据
 
 gatekeeper 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gatekeeper` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -84,4 +92,4 @@ gatekeeper 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:37:05Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:34:05Z._
