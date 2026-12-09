@@ -14,15 +14,15 @@ x install gatekeeper
 
 ## Code insight
 
-Total: **171,615** lines of code across **1081** files in the top 5 languages.
+Total: **173,535** lines of code across **1083** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 118,163 | 9,415 | 14,220 | 583 |
-| Yaml | 47,876 | 318 | 314 | 455 |
-| Json | 1,480 | 0 | 0 | 22 |
+| Yaml | 49,679 | 320 | 318 | 456 |
+| Json | 1,557 | 0 | 0 | 23 |
 | Sh | 1,120 | 256 | 345 | 18 |
-| Pan | 647 | 0 | 65 | 3 |
+| Pan | 687 | 0 | 69 | 3 |
 
 ## OpenSSF Scorecard
 
@@ -42,38 +42,38 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.24.0-rc.0` (2026-08-27)
-- **Last commit**: 2026-12-08
+- **Latest**: `v3.24.0` (2026-12-09)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 4,306 · **Forks**: 906 · **Open issues**: 1,596 · **Contributors**: 276
+- **Stars**: 4,307 · **Forks**: 907 · **Open issues**: 1,596 · **Contributors**: 276
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 2630 · **Open PRs**: 44 · **Closed issues**: 1440 · **Open issues**: 156 · **Commits**: 2439
+- **Releases**: 144 · **Merged PRs**: 2636 · **Open PRs**: 44 · **Closed issues**: 1440 · **Open issues**: 156 · **Commits**: 2442
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 30 | 15 | 0 | 4 | 29 |
-| last60d | 2026-10-09 | 1 | 50 | 19 | 5 | 11 | 55 |
-| 90d | 2026-09-09 | 1 | 76 | 23 | 6 | 15 | 89 |
-| last180d | 2026-06-11 | 5 | 239 | 37 | 13 | 24 | 231 |
-| 360d | 2025-12-13 | 12 | 467 | 42 | 38 | 34 | 427 |
-| last720d | 2024-12-18 | 30 | 806 | 44 | 148 | 60 | 750 |
+| 30d | 2026-11-09 | 2 | 36 | 14 | 0 | 4 | 32 |
+| last60d | 2026-10-10 | 2 | 56 | 19 | 5 | 11 | 58 |
+| 90d | 2026-09-10 | 2 | 79 | 23 | 6 | 15 | 92 |
+| last180d | 2026-06-12 | 6 | 244 | 37 | 13 | 24 | 234 |
+| 360d | 2025-12-14 | 13 | 473 | 42 | 38 | 34 | 430 |
+| last720d | 2024-12-19 | 31 | 812 | 44 | 148 | 59 | 752 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [gator-v3.23.1-darwin-amd64.tar.gz](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.1/gator-v3.23.1-darwin-amd64.tar.gz) | 39.5 MiB | `native/darwin/x64` |
-| [gator-v3.23.1-darwin-arm64.tar.gz](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.1/gator-v3.23.1-darwin-arm64.tar.gz) | 36.8 MiB | `native/darwin/arm64` |
-| [gator-v3.23.1-linux-amd64.tar.gz](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.1/gator-v3.23.1-linux-amd64.tar.gz) | 37.6 MiB | `native/linux/x64` |
-| [gator-v3.23.1-linux-arm64.tar.gz](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.1/gator-v3.23.1-linux-arm64.tar.gz) | 34.0 MiB | `native/linux/arm64` |
-| [sha256sums.txt](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.1/sha256sums.txt) | 406 B | `other` |
+| [gator-v3.24.0-darwin-amd64.tar.gz](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/gator-v3.24.0-darwin-amd64.tar.gz) | 41.9 MiB | `native/darwin/x64` |
+| [gator-v3.24.0-darwin-arm64.tar.gz](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/gator-v3.24.0-darwin-arm64.tar.gz) | 39.0 MiB | `native/darwin/arm64` |
+| [gator-v3.24.0-linux-amd64.tar.gz](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/gator-v3.24.0-linux-amd64.tar.gz) | 39.8 MiB | `native/linux/x64` |
+| [gator-v3.24.0-linux-arm64.tar.gz](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/gator-v3.24.0-linux-arm64.tar.gz) | 36.1 MiB | `native/linux/arm64` |
+| [sha256sums.txt](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/sha256sums.txt) | 406 B | `other` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for gatekeeper lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:58:23Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:53:54Z._
