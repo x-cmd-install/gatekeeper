@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 36 | 14 | 0 | 4 | 32 |
-| last60d | 2026-10-10 | 2 | 56 | 19 | 5 | 11 | 58 |
-| 90d | 2026-09-10 | 2 | 79 | 23 | 6 | 15 | 92 |
-| last180d | 2026-06-12 | 6 | 244 | 37 | 13 | 24 | 234 |
-| 360d | 2025-12-14 | 13 | 473 | 42 | 38 | 34 | 430 |
-| last720d | 2024-12-19 | 31 | 812 | 44 | 148 | 59 | 752 |
+| 30d | 2026-11-10 | 2 | 34 | 13 | 0 | 3 | 32 |
+| last60d | 2026-10-11 | 2 | 56 | 19 | 5 | 11 | 58 |
+| 90d | 2026-09-11 | 2 | 78 | 23 | 6 | 15 | 92 |
+| last180d | 2026-06-13 | 6 | 244 | 37 | 13 | 24 | 234 |
+| 360d | 2025-12-15 | 13 | 462 | 42 | 38 | 34 | 430 |
+| last720d | 2024-12-20 | 31 | 812 | 44 | 148 | 59 | 752 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gatekeeper lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:53:54Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:11:14Z._
