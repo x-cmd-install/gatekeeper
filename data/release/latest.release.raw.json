@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 43896166,
       "digest": "sha256:9834d44e3a14b5bc6c73233880eeae4440de90b2708e7cd0ef4fdf862ee9cd7e",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-09T05:26:59Z",
       "updated_at": "2026-12-09T05:27:01Z",
       "browser_download_url": "https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/gator-v3.24.0-darwin-amd64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 40852196,
       "digest": "sha256:eae101c37c73a9dedaed226c64b268a95616709db2110165197dd14087f99371",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-09T05:26:59Z",
       "updated_at": "2026-12-09T05:27:01Z",
       "browser_download_url": "https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/gator-v3.24.0-darwin-arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 41721458,
       "digest": "sha256:64d7400649d2d48bcd31943ac9d050cdefd83eb128dadbe76e9595e9eada18f9",
-      "download_count": 23,
+      "download_count": 63,
       "created_at": "2026-12-09T05:26:59Z",
       "updated_at": "2026-12-09T05:27:01Z",
       "browser_download_url": "https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/gator-v3.24.0-linux-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 37829675,
       "digest": "sha256:028127791093cc8d9b1bb70fd36f9fc4a410805a5dcd16f92c265dedbcc4b22a",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-09T05:26:59Z",
       "updated_at": "2026-12-09T05:27:01Z",
       "browser_download_url": "https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/gator-v3.24.0-linux-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 406,
       "digest": "sha256:9479b6dad6a19bbe51fd3c608a7b0f5d228b4966a5682e3646b317a33af5a30b",
-      "download_count": 6,
+      "download_count": 18,
       "created_at": "2026-12-09T05:26:59Z",
       "updated_at": "2026-12-09T05:26:59Z",
       "browser_download_url": "https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/sha256sums.txt"
