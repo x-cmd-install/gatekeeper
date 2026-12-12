@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 40852196,
       "digest": "sha256:eae101c37c73a9dedaed226c64b268a95616709db2110165197dd14087f99371",
-      "download_count": 19,
+      "download_count": 21,
       "created_at": "2026-12-09T05:26:59Z",
       "updated_at": "2026-12-09T05:27:01Z",
       "browser_download_url": "https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/gator-v3.24.0-darwin-arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 41721458,
       "digest": "sha256:64d7400649d2d48bcd31943ac9d050cdefd83eb128dadbe76e9595e9eada18f9",
-      "download_count": 217,
+      "download_count": 378,
       "created_at": "2026-12-09T05:26:59Z",
       "updated_at": "2026-12-09T05:27:01Z",
       "browser_download_url": "https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/gator-v3.24.0-linux-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 37829675,
       "digest": "sha256:028127791093cc8d9b1bb70fd36f9fc4a410805a5dcd16f92c265dedbcc4b22a",
-      "download_count": 17,
+      "download_count": 57,
       "created_at": "2026-12-09T05:26:59Z",
       "updated_at": "2026-12-09T05:27:01Z",
       "browser_download_url": "https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/gator-v3.24.0-linux-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 406,
       "digest": "sha256:9479b6dad6a19bbe51fd3c608a7b0f5d228b4966a5682e3646b317a33af5a30b",
-      "download_count": 67,
+      "download_count": 112,
       "created_at": "2026-12-09T05:26:59Z",
       "updated_at": "2026-12-09T05:26:59Z",
       "browser_download_url": "https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/sha256sums.txt"
