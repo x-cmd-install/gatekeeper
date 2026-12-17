@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,310 · **Forks**: 908 · **Open issues**: 1,596 · **Contributors**: 276
+- **Stars**: 4,312 · **Forks**: 908 · **Open issues**: 1,596 · **Contributors**: 276
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 2636 · **Open PRs**: 44 · **Closed issues**: 1440 · **Open issues**: 156 · **Commits**: 2442
+- **Releases**: 144 · **Merged PRs**: 2636 · **Open PRs**: 50 · **Closed issues**: 1440 · **Open issues**: 156 · **Commits**: 2442
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 30 | 13 | 0 | 3 | 23 |
-| last60d | 2026-10-16 | 2 | 55 | 18 | 3 | 10 | 52 |
-| 90d | 2026-09-16 | 2 | 77 | 23 | 6 | 15 | 80 |
-| last180d | 2026-06-18 | 6 | 227 | 37 | 13 | 23 | 214 |
-| 360d | 2025-12-20 | 13 | 461 | 42 | 38 | 34 | 428 |
-| last720d | 2024-12-25 | 31 | 812 | 44 | 148 | 59 | 752 |
+| 30d | 2026-11-17 | 2 | 27 | 17 | 0 | 2 | 23 |
+| last60d | 2026-10-18 | 2 | 55 | 24 | 3 | 10 | 52 |
+| 90d | 2026-09-18 | 2 | 74 | 27 | 6 | 13 | 80 |
+| last180d | 2026-06-20 | 6 | 226 | 43 | 13 | 23 | 214 |
+| 360d | 2025-12-22 | 13 | 461 | 48 | 37 | 34 | 428 |
+| last720d | 2024-12-27 | 31 | 812 | 50 | 148 | 59 | 752 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gatekeeper lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:54:17Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:57:00Z._
