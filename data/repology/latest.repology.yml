@@ -1,14 +1,3 @@
-- repo: nix_unstable
-  srcname: gatekeeper
-  visiblename: gatekeeper
-  version: 3.23.1
-  origversion: null
-  status: newest
-  summary: Policy Controller for Kubernetes
-  maintainers:
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: alt_p11
   srcname: gatekeeper
   binnames:
@@ -31,8 +20,8 @@
     - gatekeeper
     - gatekeeper-debuginfo
   visiblename: gatekeeper
-  version: 5.1.0
-  origversion: 5.1.0-alt1
+  version: 5.2.0
+  origversion: 5.2.0-alt1
   status: untrusted
   summary: An OpenID / Proxy service
   maintainers:
@@ -100,6 +89,17 @@
   srcname: gatekeeper
   visiblename: gatekeeper
   version: 3.23.1
+  origversion: null
+  status: outdated
+  summary: Policy Controller for Kubernetes
+  maintainers:
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_unstable
+  srcname: gatekeeper
+  visiblename: gatekeeper
+  version: 3.24.0
   origversion: null
   status: newest
   summary: Policy Controller for Kubernetes
