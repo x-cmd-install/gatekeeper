@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,315 · **Forks**: 909 · **Open issues**: 1,599 · **Contributors**: 276
+- **Stars**: 4,316 · **Forks**: 910 · **Open issues**: 1,600 · **Contributors**: 276
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 2642 · **Open PRs**: 44 · **Closed issues**: 1442 · **Open issues**: 157 · **Commits**: 2448
+- **Releases**: 144 · **Merged PRs**: 2642 · **Open PRs**: 45 · **Closed issues**: 1442 · **Open issues**: 158 · **Commits**: 2448
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 24 | 10 | 0 | 4 | 25 |
-| last60d | 2026-10-26 | 2 | 57 | 20 | 1 | 9 | 53 |
-| 90d | 2026-09-26 | 2 | 79 | 25 | 5 | 14 | 83 |
-| last180d | 2026-06-28 | 5 | 222 | 35 | 14 | 25 | 211 |
-| 360d | 2025-12-30 | 13 | 467 | 42 | 39 | 35 | 434 |
-| last720d | 2025-01-04 | 31 | 816 | 44 | 149 | 60 | 755 |
+| 30d | 2026-11-26 | 1 | 24 | 11 | 0 | 5 | 25 |
+| last60d | 2026-10-27 | 2 | 57 | 21 | 1 | 10 | 53 |
+| 90d | 2026-09-27 | 2 | 79 | 26 | 5 | 15 | 83 |
+| last180d | 2026-06-29 | 5 | 215 | 36 | 14 | 26 | 211 |
+| 360d | 2025-12-31 | 13 | 467 | 43 | 39 | 36 | 434 |
+| last720d | 2025-01-05 | 31 | 816 | 45 | 149 | 61 | 755 |
 
 ## Release assets
 
@@ -75,6 +75,14 @@ Lowest-scoring checks:
 | [gator-v3.24.0-linux-arm64.tar.gz](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/gator-v3.24.0-linux-arm64.tar.gz) | 36.1 MiB | `native/linux/arm64` |
 | [sha256sums.txt](https://github.com/open-policy-agent/gatekeeper/releases/download/v3.24.0/sha256sums.txt) | 406 B | `other` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/gatekeeper). **1** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `3.24.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for gatekeeper lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gatekeeper` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +92,4 @@ Install metadata for gatekeeper lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:09:30Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:04:39Z._
